@@ -79,50 +79,80 @@ export default function Contact() {
             get back to you soon.
           </p>
 
-          {/* Contact Info */}
-          <div className="mt-10 space-y-5">
+         {/* Contact Info */}
+<div className="mt-10 space-y-5">
 
-            {/* Email */}
-            <div className="flex items-start gap-4 sm:gap-5">
+  {/* Email */}
+  <div className="flex items-start gap-4 sm:gap-5">
 
-              <div className="min-w-[50px] w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#101828] border border-cyan-500/10 flex items-center justify-center text-cyan-400 text-lg sm:text-xl">
-                <FaEnvelope />
-              </div>
+    <a
+      href="mailto:programmerharshit2003@gmail.com"
+      className="min-w-[50px] w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#101828] border border-cyan-500/10 flex items-center justify-center text-cyan-400 text-lg sm:text-xl hover:scale-110 hover:border-cyan-400 transition duration-300"
+    >
+      <FaEnvelope />
+    </a>
 
-              <div className="break-all">
-                <p className="text-gray-400 text-sm">
-                  Email
-                </p>
+    <div className="break-all">
+      <p className="text-gray-400 text-sm">
+        Email
+      </p>
 
-                <a
-                  href="mailto:programmerharshit2003@gmail.com"
-                  className="text-white hover:text-cyan-400 transition text-sm sm:text-base"
-                >
-                  programmerharshit2003@gmail.com
-                </a>
-              </div>
-            </div>
+      <a
+        href="mailto:programmerharshit2003@gmail.com"
+        className="text-white hover:text-cyan-400 transition text-sm sm:text-base"
+      >
+        programmerharshit2003@gmail.com
+      </a>
+    </div>
+  </div>
 
-            {/* Phone */}
-            <div className="flex items-start gap-4 sm:gap-5">
+  {/* Phone */}
+  <div className="flex items-start gap-4 sm:gap-5">
 
-              <div className="min-w-[50px] w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#101828] border border-purple-500/10 flex items-center justify-center text-purple-400 text-lg sm:text-xl">
-                <FaPhoneAlt />
-              </div>
+    <a
+      href="tel:+917080823034"
+      className="min-w-[50px] w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#101828] border border-purple-500/10 flex items-center justify-center text-purple-400 text-lg sm:text-xl hover:scale-110 hover:border-purple-400 transition duration-300"
+    >
+      <FaPhoneAlt />
+    </a>
 
-              <div>
-                <p className="text-gray-400 text-sm">
-                  Phone
-                </p>
+    <div>
+      <p className="text-gray-400 text-sm">
+        Phone
+      </p>
 
-                <a
-                  href="tel:+917080823034"
-                  className="text-white hover:text-purple-400 transition text-sm sm:text-base"
-                >
-                  +91 70808 23034
-                </a>
-              </div>
-            </div>
+      <a
+        href="tel:+917080823034"
+        className="text-white hover:text-purple-400 transition text-sm sm:text-base"
+      >
+        +91 70808 23034
+      </a>
+    </div>
+  </div>
+
+  {/* Location */}
+  <div className="flex items-start gap-4 sm:gap-5">
+
+    <a
+      href="https://maps.google.com/?q=Noida,India"
+      target="_blank"
+      rel="noreferrer"
+      className="min-w-[50px] w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#101828] border border-pink-500/10 flex items-center justify-center text-pink-400 text-lg sm:text-xl hover:scale-110 hover:border-pink-400 transition duration-300"
+    >
+      <FaMapMarkerAlt />
+    </a>
+
+    <div>
+      <p className="text-gray-400 text-sm">
+        Location
+      </p>
+
+      <p className="text-white text-sm sm:text-base">
+        Noida, India
+      </p>
+    </div>
+  </div>
+</div>
 
             {/* Location */}
             <div className="flex items-start gap-4 sm:gap-5">
