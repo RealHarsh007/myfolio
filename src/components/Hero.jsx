@@ -156,7 +156,7 @@ export default function Hero() {
             </div>
 
             {/* Tailwind Card */}
-            <div className="absolute bottom-14 left-2 md:-left-16 w-[90px] md:w-[140px] h-[80px] md:h-[120px] bg-[#111827]/95 border border-cyan-500/20 rounded-[20px] backdrop-blur-xl shadow-2xl flex flex-col items-center justify-center">
+            <div className="absolute bottom-14 left-5 md:-left-16 w-[90px] md:w-[140px] h-[80px] md:h-[120px] bg-[#111827]/95 border border-cyan-500/20 rounded-[20px] backdrop-blur-xl shadow-2xl flex flex-col items-center justify-center">
 
               <div className="text-cyan-400 text-3xl md:text-5xl mb-1">
                 ~
