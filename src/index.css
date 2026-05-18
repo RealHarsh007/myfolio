@@ -2,25 +2,200 @@
 @tailwind components;
 @tailwind utilities;
 
-body{
-  margin:0;
-  background:black;
-  color:white;
-  font-family:sans-serif;
-}
-@keyframes spinSlow {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.animate-spin-slow {
-  animation: spinSlow 8s linear infinite;
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
 }
+
+body {
+  background: #050816;
+  color: white;
+  font-family: sans-serif;
+  overflow-x: hidden;
+}
+
+/* =========================
+   MEDIA RESPONSIVE
+========================= */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* =========================
+   SECTION FIX
+========================= */
+section {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =========================
+   RESPONSIVE CONTAINER
+========================= */
+.container-custom {
+  width: 100%;
+  max-width: 1280px;
+  margin: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* =========================
+   RESPONSIVE TEXT
+========================= */
+.heading-xl {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1.1;
+}
+
+.heading-lg {
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.heading-md {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+.text-responsive {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+
+/* =========================
+   FLEX HELPERS
+========================= */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   GRID RESPONSIVE
+========================= */
+.grid-responsive {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* =========================
+   CARD FIX
+========================= */
+.card-responsive {
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+/* =========================
+   RESPONSIVE PADDING
+========================= */
+.section-padding {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}
+
+/* =========================
+   MOBILE FIXES
+========================= */
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 2.5rem !important;
+  }
+
+  h2 {
+    font-size: 1.8rem !important;
+  }
+
+  p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .mobile-center {
+    text-align: center;
+  }
+
+  .mobile-full {
+    width: 100% !important;
+  }
+
+  .mobile-stack {
+    flex-direction: column !important;
+  }
+
+  .mobile-hide {
+    display: none !important;
+  }
+}
+
+/* =========================
+   BUTTON FIX
+========================= */
+button {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* =========================
+   INPUT FIX
+========================= */
+input,
+textarea {
+  outline: none;
+}
+
+/* =========================
+   SMOOTH SELECTION
+========================= */
+::selection {
+  background: #06b6d4;
+  color: white;
+}
+
+/* =========================
+   CUSTOM SCROLLBAR
+========================= */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #06b6d4;
+  border-radius: 20px;
+}
+
+/* =========================
+   ANIMATION
+========================= */
 @keyframes spinSlow {
   from {
     transform: rotate(0deg);

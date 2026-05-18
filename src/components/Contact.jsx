@@ -117,10 +117,11 @@ export default function Contact() {
                 </p>
 
                 <a
-                  href="tel:+919999999999"
+                  href="tel:+917080823034"
                   className="text-white hover:text-purple-400 transition"
                 >
-                  +91 99999 99999
+                  +91 70808 23034
+                  
                 </a>
               </div>
             </div>
